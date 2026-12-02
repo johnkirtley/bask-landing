@@ -1,7 +1,7 @@
 {
-  "lastScan": "2026-12-01",
-  "lastScanFile": "content-loops/research/reddit-scan-2026-12-01.md",
-  "searchMethod": "PullPush returned a non-JSON challenge response for all five target communities; Bing returned no extractable Reddit thread permalinks; sampled direct Reddit retrieval returned 403. The verified 2026-11-27 source set was retained; no new signals were claimed.",
+  "lastScan": "2026-12-02",
+  "lastScanFile": "content-loops/research/reddit-scan-2026-12-02.md",
+  "searchMethod": "PullPush returned a non-JSON Cloudflare challenge response for all five target communities; Bing returned no extractable Reddit thread permalinks; sampled direct Reddit retrieval returned 403. The verified 2026-11-27 source set was retained; no new signals were claimed.",
   "themesFound": 4,
   "sourcesCount": 8,
   "newSignals": [],
