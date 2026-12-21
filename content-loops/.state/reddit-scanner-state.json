@@ -1,7 +1,7 @@
 {
-  "lastScan": "2026-12-20",
-  "lastScanFile": "content-loops/research/reddit-scan-2026-12-20.md",
-  "searchMethod": "PullPush returned non-JSON challenge pages for all five target communities; Bing produced no usable Reddit thread links; direct Reddit retrieval returned 403 responses. The verified 2026-11-27 source set was retained; no new signals were claimed.",
+  "lastScan": "2026-12-21",
+  "lastScanFile": "content-loops/research/reddit-scan-2026-12-21.md",
+  "searchMethod": "PullPush returned 403 responses for all five target communities; Bing produced no usable Reddit thread links. The verified 2026-11-27 source set was retained; no new signals were claimed.",
   "themesFound": 4,
   "sourcesCount": 8,
   "newSignals": [],
