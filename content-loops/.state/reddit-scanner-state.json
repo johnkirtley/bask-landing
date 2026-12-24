@@ -1,6 +1,6 @@
 {
-  "lastScan": "2026-12-23",
-  "lastScanFile": "content-loops/research/reddit-scan-2026-12-23.md",
+  "lastScan": "2026-12-24",
+  "lastScanFile": "content-loops/research/reddit-scan-2026-12-24.md",
   "searchMethod": "PullPush returned non-JSON responses for all five target communities; Bing produced no usable Reddit thread links; direct Reddit fetches returned 403. The verified 2026-11-27 source set was retained; no new signals were claimed.",
   "themesFound": 4,
   "sourcesCount": 8,
