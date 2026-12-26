@@ -1,7 +1,7 @@
 {
-  "lastScan": "2026-12-25",
-  "lastScanFile": "content-loops/research/reddit-scan-2026-12-25.md",
-  "searchMethod": "PullPush returned 403 responses for all five target communities; Bing produced no usable Reddit thread links; a direct Reddit fetch returned 403. The verified 2026-11-27 source set was retained; no new signals were claimed.",
+  "lastScan": "2026-12-26",
+  "lastScanFile": "content-loops/research/reddit-scan-2026-12-26.md",
+  "searchMethod": "PullPush returned a Cloudflare 403 for the target-community API; Bing produced no usable Reddit thread links for any target query; a direct Reddit fetch returned 403. The verified 2026-11-27 source set was retained; no new signals were claimed.",
   "themesFound": 4,
   "sourcesCount": 8,
   "newSignals": [],
